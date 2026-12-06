@@ -1,6 +1,6 @@
 # Frontend Mentor - Grid landing page
 
-![Design preview for the Grid landing page coding challenge](./preview.jpg)
+![Design preview for the Grid landing page coding challenge](./assets/images/screenshot-landin-page1.png)
 
 ## Welcome! 👋
 
@@ -81,8 +81,7 @@ Feel free to use any workflow that you feel comfortable with. Below is a suggest
 As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
 
 - [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+m/)
 
 You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
 
