@@ -1,0 +1,278 @@
+ * {
+          box-sizing: border-box;
+ }
+
+ body {
+          width: 100%;
+          font-size: 17px;
+          height: 230vh;
+ }
+
+ main {
+
+          background-color: hsla(224, 100%, 95%, 1);
+          width: 360px;
+          height: 300vh;
+          display: flex;
+          flex-direction: column;
+          margin: auto;
+          background-color: hsl(220, 100%, 64%);
+          position: relative;
+          ;
+
+
+ }
+
+
+
+ nav {
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+
+
+ }
+
+ summary {
+          list-style: none;
+
+ }
+
+ .icon-close,
+ .icon-open {
+          position: absolute;
+          top: 5px;
+          right: 5px;
+          cursor: pointer;
+ }
+
+ ul li {
+          display: block;
+          list-style: none;
+          width: 100%;
+
+ }
+
+ ul {
+          position: relative;
+          transform: translate(-50%, 50%);
+          background-color: blue;
+
+ }
+
+
+ ul li a {
+          text-decoration: none;
+          font-size: 1.2em;
+          color: hsla(224, 100%, 95%, 1)
+ }
+
+ .icon-close {
+          display: none;
+ }
+
+ .menu-toogle[open] .icon-open {
+          display: none;
+
+ }
+
+
+
+ section {
+
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-start;
+          height: 100%;
+
+
+ }
+
+
+
+ .menu-toogle[open] .icon-close {
+          display: block;
+ }
+
+ header:has(.menu-toogle[open])~section {
+          display: none;
+ }
+
+ header:has(.menu-toogle[open]) {
+          background-color: blue;
+
+ }
+
+
+
+ :is(section, aside, footer, header) {
+          height: 100%;
+          width: 100%;
+          padding-inline-start: 15px;
+          padding-inline-end: 15px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+
+ }
+
+
+ hr {
+          height: 0px;
+          width: 100%;
+          color: brown;
+          margin: 0px;
+          padding: 0px;
+
+ }
+
+ .start {
+          width: 90%;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+ }
+
+ section p,
+ h6,
+ strong {
+          color: hsla(224, 100%, 95%, 0.4);
+ }
+
+ h1,
+ p,
+ span,
+ b {
+          color: hsl(224, 100%, 95%);
+ }
+
+ strong {
+          font-size: 0.8em;
+          display: block;
+ }
+
+ footer {
+          height: 52%;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+ }
+
+ @media (min-width:768px) {
+
+
+          main {
+                   width: 850px;
+                   height: 90vh;
+                   display: grid;
+                   grid-template-columns: repeat(4, 25%);
+                   grid-template-rows: 15% repeat(2, 35%) 10%;
+
+          }
+
+          hr {
+                   display: none;
+          }
+
+          section,
+          header,
+          aside,
+          footer {
+                   border: 1px solid hsla(224, 100%, 95%, 0.4);
+                   margin: 0px;
+                   width: 100%;
+                   height: 100%;
+
+          }
+
+          header:has(.menu-toogle[open])~section {
+                   display: block;
+                   position: relative;
+                   display: flex;
+                   flex-direction: column;
+                   justify-content: space-between;
+                   height: 100%;
+
+          }
+
+
+          ul li {
+                   position: relative;
+                   top: 30%;
+                   right: -12%;
+
+          }
+
+          header:has(.menu-toogle[open]) ul {
+                   position: absolute;
+                   top: -45%;
+                   right: -12.5%;
+                   width: 25.2%;
+                   height: 85vh;
+          }
+
+          header:has(.menu-toogle[open])~.aside-tow,
+          header:has(.menu-toogle[open])~.aside-four {
+                   visibility: hidden;
+
+
+          }
+
+
+
+
+          header {
+                   grid-column: 4 span;
+                   grid-row: 1;
+          }
+
+          section {
+                   grid-column: 1/2 span;
+                   grid-row: 2 /2 span;
+
+          }
+
+          .aside-one {
+                   grid-column: 3/1 span;
+                   grid-row: 2 /1 span;
+          }
+
+          .aside-tow {
+                   grid-column: 4/1 span;
+                   grid-row: 2 /1 span;
+          }
+
+          .aside-three {
+                   grid-column: 3/1 span;
+                   grid-row: 3/1 span;
+
+          }
+
+          .aside-four {
+                   grid-column: 4/1 span;
+                   grid-row: 3/1 span;
+          }
+
+          footer {
+                   grid-column: 1 /-1;
+                   grid-row: -2/-1;
+                   display: flex;
+                   flex-direction: row;
+                   justify-content: space-between;
+          }
+
+          p,
+          strong,
+          span,
+          h1,
+          h6,
+          img,
+          b {
+                   margin-inline: 20px;
+          }
+
+
+
+
+ }
